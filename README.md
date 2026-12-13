@@ -31,6 +31,20 @@
 ## Patches
 
 <!-- patches:start -->
+
+### `com.grofers.customerapp.lit` 18.43.0
+
+| Patch | What it does |
+|---|---|
+| Bypass root detection | Disables su binary checks in Zomato PaymentKit. |
+| Clear default tip amount | Prevents pre-selected default tips in the checkout tip widget. |
+| Disable P2P seeder | Stops Blinkit's background P2P asset seeding service from running. |
+| Disable update prompts | Blocks mandatory and optional in-app update bottom sheets. |
+| Experience & video tweaks | Disables auto-playing product videos, rating prompts, and launch address resets. |
+| Hide ads & sponsored banners | Filters monetized banners and ad-tagged snippets from Blinkit. |
+| Spoof battery, hardware & VPN telemetry | Randomizes/fixes battery level, hides VPN state, and redacts hardware telemetry. |
+| Unlock Developer options | Exposes Blinkit's built-in Developer options (Location Mocker, Env switcher) in Profile. |
+
 <!-- patches:end -->
 
 ## Public Key
