@@ -1,14 +1,9 @@
 package app.prathxm.patches.blinkit.core
 
 import app.prathxm.blinkit.settings.bindings.BlinkitSettingsEntry
-import app.reseam.patch.Type
 import app.reseam.patch.after
 import app.reseam.patch.before
-import app.reseam.patch.dex.AccessFlags
-import app.reseam.patch.field
 import app.reseam.patch.invoke
-import app.reseam.patch.klass
-import app.reseam.patch.method
 import app.reseam.patch.settings.About
 import app.reseam.patch.settings.Brand
 import app.reseam.patch.settings.Color
@@ -20,22 +15,6 @@ import app.reseam.patch.settings.Verbatim
 import app.reseam.patch.settings.settingsHost
 
 val BLINKIT = "com.grofers.customerapp.lit"("18.43.0")
-
-private val deeplinkRouterClass = klass("com.blinkit.consumerapp.deeplink.a")
-private val profileTransformerClass = klass("com.blinkit.quickdelivery.compose.pagetransformer.transformers.profile.d")
-
-private val profileTransformerClinit = profileTransformerClass.method("<clinit>")
-private val profileLoggedInIds = profileTransformerClass.field("f")
-private val profileLoggedOutIds = profileTransformerClass.field("g")
-
-private val handleDeeplinkMethod = method("handleDeeplink") {
-    inClass(deeplinkRouterClass)
-    flags(AccessFlags.STATIC)
-    paramCount(5)
-    param(0, "android.content.Context")
-    param(2, Type.String)
-    returns(Type.Boolean)
-}
 
 val blinkitBrand =
     Brand(
@@ -202,7 +181,7 @@ val blinkitSettings = settingsHost("blinkit") {
             files.write(PROFILE_ASSET, updated.toByteArray(Charsets.UTF_8))
         }
 
-        profileTransformerClinit.after {
+        profileAllowedIdsClinit.after {
             setStatic(
                 profileLoggedInIds,
                 BlinkitSettingsEntry.withPatchesId(staticField(profileLoggedInIds)),
@@ -214,7 +193,7 @@ val blinkitSettings = settingsHost("blinkit") {
         }
 
         handleDeeplinkMethod.before {
-            whenTrue(BlinkitSettingsEntry.handleDeeplink(param(2))) {
+            whenTrue(BlinkitSettingsEntry.handleDeeplink(param(1))) {
                 returnTrue()
             }
         }
