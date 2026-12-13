@@ -1,0 +1,6 @@
+[bundle]
+name = "blinkit-patches"
+author = "PrathxmOp"
+description = "Reseam patches for Blinkit"
+license = "AGPL-3.0"
+format_version = 1

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="section_ads">Feed &amp; Ads</string>
+    <string name="section_privacy">Privacy &amp; Telemetry</string>
+    <string name="section_experience">Experience &amp; Cart</string>
+    <string name="section_security">Security &amp; Developer</string>
+
+    <string name="page_battery">Battery spoofing</string>
+    <string name="page_battery_summary">Randomize or fix the battery level reported to Blinkit.</string>
+    <string name="section_battery_mode">Mode</string>
+    <string name="section_battery_fixed">Custom level</string>
+
+    <string name="hide_ads">Hide sponsored banners &amp; ads</string>
+    <string name="hide_ads_summary">Filters monetized banners and ad-tagged snippets.</string>
+
+    <string name="hide_cart_upsells">Hide cart upsells &amp; donations</string>
+    <string name="hide_cart_upsells_summary">Removes Feeding India, ambulance donation, and cart upsell prompts.</string>
+
+    <string name="battery_mode">Battery spoof mode</string>
+    <string name="battery_mode_summary">Choose whether to report real, random (80–100%), or fixed battery.</string>
+    <string name="battery_mode_off">Off (Real battery)</string>
+    <string name="battery_mode_random">Random (80%–100%)</string>
+    <string name="battery_mode_fixed">Fixed percentage</string>
+
+    <string name="battery_level">Fixed battery level</string>
+    <string name="battery_level_summary">Used only when Battery spoof mode is set to Fixed percentage.</string>
+
+    <string name="redact_hardware">Redact hardware &amp; device tier</string>
+    <string name="redact_hardware_summary">Neutralizes CPU, RAM, storage, IMEI, and serial telemetry.</string>
+
+    <string name="hide_vpn">Hide VPN connection</string>
+    <string name="hide_vpn_summary">Always reports VPN as disconnected to location checks.</string>
+
+    <string name="disable_p2p">Disable P2P seeder</string>
+    <string name="disable_p2p_summary">Prevents Blinkit\'s background P2P asset seeding service from running.</string>
+
+    <string name="ghost_mode">Ghost Mode</string>
+    <string name="ghost_mode_summary">Incognito: hides order history, search history, and pauses analytics.</string>
+
+    <string name="disable_autoplay_videos">Disable auto-play product videos</string>
+    <string name="disable_autoplay_videos_summary">Stops product videos from auto-playing in grids and search.</string>
+
+    <string name="keep_address_on_launch">Keep selected address on launch</string>
+    <string name="keep_address_on_launch_summary">Stops Blinkit from resetting your chosen address on app open.</string>
+
+    <string name="hide_bought_earlier_badge">Hide \'Bought earlier\' badge</string>
+    <string name="hide_bought_earlier_badge_summary">Removes the Bought earlier tag from product cards in search and feeds.</string>
+
+    <string name="hide_scarcity_badges">Hide \'2 left\' FOMO badges</string>
+    <string name="hide_scarcity_badges_summary">Hides low-stock urgency labels on product cards.</string>
+
+    <string name="show_unit_price">Show price per 100g / 100ml</string>
+    <string name="show_unit_price_summary">Calculates unit price on product cards to spot the best-value pack.</string>
+
+    <string name="disable_notification_nag">Disable notification prompts</string>
+    <string name="disable_notification_nag_summary">Blocks Blinkit\'s in-app notification permission popups on launch.</string>
+
+    <string name="unlock_order_history_search">Unlock order history search</string>
+    <string name="unlock_order_history_search_summary">Force-enables searching within past orders.</string>
+
+    <string name="disable_print_compression">Disable Print Studio compression</string>
+    <string name="disable_print_compression_summary">Keeps original image quality when uploading files to Blinkit Print.</string>
+
+    <string name="show_real_discount_percent">Fake discount detector (% OFF)</string>
+    <string name="show_real_discount_percent_summary">Shows real % discount from MRP vs price on product cards.</string>
+
+    <string name="skip_promo_splash">Skip promo splash screens</string>
+    <string name="skip_promo_splash_summary">Blocks server-pushed full-screen promotional splash banners on launch.</string>
+
+    <string name="disable_app_rating">Disable app rating prompts</string>
+    <string name="disable_app_rating_summary">Never shows in-app Play Store rating dialogs.</string>
+
+    <string name="zero_default_tip">Clear default tip amount</string>
+    <string name="zero_default_tip_summary">Prevents a pre-selected default tip amount on checkout.</string>
+
+    <string name="bypass_root">Bypass root detection</string>
+    <string name="bypass_root_summary">Disables su binary checks in PaymentKit.</string>
+
+    <string name="disable_force_update">Disable update prompts</string>
+    <string name="disable_force_update_summary">Blocks mandatory and optional in-app update bottom sheets.</string>
+
+    <string name="unlock_dev_options">Unlock Developer options</string>
+    <string name="unlock_dev_options_summary">Shows Blinkit\'s built-in Developer options (Location Mocker, Env switcher) in Profile.</string>
+
+    <string name="unlock_dev_mock_location">Mock location without login</string>
+    <string name="unlock_dev_mock_location_summary">Removes the login requirement for Developer options Location Mocker.</string>
+</resources>
